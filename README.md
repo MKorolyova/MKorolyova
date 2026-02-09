@@ -90,17 +90,11 @@ I’m Computer Science student at UTSA interested in backend development, system
           width="40"
           height="30"/> 
   </a> 
-  
-
-  
-
-  
-
     
 </p>
 
 
-<h3 align="left">Connect with me:</h3>
+<h3 align="left">Connect with me </h3>
 
 <div align="left">
   
